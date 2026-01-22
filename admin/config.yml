@@ -1,0 +1,100 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+media_folder: "anh/uploads"
+public_folder: "/anh/uploads"
+
+publish_mode: simple
+
+collections:
+  - name: "site"
+    label: "Cài đặt trang"
+    files:
+      - file: "data/site.json"
+        label: "Site"
+        name: "site"
+        format: "json"
+        fields:
+          - label: "Brand"
+            name: "brand"
+            widget: "object"
+            fields:
+              - {label: "Mark", name: "markText", widget: "string"}
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Subtitle", name: "subtitle", widget: "string"}
+          - label: "Contact"
+            name: "contact"
+            widget: "object"
+            fields:
+              - {label: "Zalo", name: "zalo", widget: "string"}
+              - {label: "Telegram", name: "telegram", widget: "string"}
+          - label: "Home"
+            name: "home"
+            widget: "object"
+            fields:
+              - label: "Layout"
+                name: "layout"
+                widget: "object"
+                fields:
+                  - {label: "Left tall slug", name: "leftTallSlug", widget: "string"}
+                  - label: "Right slugs"
+                    name: "rightSlugs"
+                    widget: "list"
+              - label: "Cards"
+                name: "cards"
+                widget: "list"
+                fields:
+                  - {label: "Slug", name: "slug", widget: "string"}
+                  - {label: "Style", name: "style", widget: "select", options: ["light","primary"], default: "light"}
+
+  - name: "products"
+    label: "Sản phẩm"
+    files:
+      - file: "data/products.json"
+        label: "Products"
+        name: "products"
+        format: "json"
+        fields:
+          - label: "Gmail"
+            name: "gmail"
+            widget: "object"
+            fields: &product_fields
+              - {label: "Card title lines", name: "cardTitleLines", widget: "list"}
+              - {label: "Page title", name: "pageTitle", widget: "string"}
+              - {label: "Subtitle", name: "subtitle", widget: "string", required: false}
+              - label: "Plans"
+                name: "plans"
+                widget: "list"
+                fields:
+                  - {label: "ID", name: "id", widget: "string"}
+                  - {label: "Label", name: "label", widget: "string"}
+                  - {label: "Price", name: "price", widget: "string"}
+                  - {label: "Promo price", name: "promoPrice", widget: "string", required: false}
+                  - {label: "Unit", name: "unit", widget: "string", required: false}
+                  - {label: "Best", name: "best", widget: "boolean", required: false}
+                  - {label: "Bullets", name: "bullets", widget: "list", required: false}
+                  - {label: "CTA message", name: "ctaMsg", widget: "string", required: false}
+              - {label: "Highlights", name: "highlights", widget: "list", required: false}
+
+          - label: "Canva"
+            name: "canva"
+            widget: "object"
+            fields: *product_fields
+
+          - label: "ChatGPT"
+            name: "chatgpt"
+            widget: "object"
+            fields: *product_fields
+
+          - label: "Veo3"
+            name: "veo3"
+            widget: "object"
+            fields: *product_fields
+
+          - label: "Capcut"
+            name: "capcut"
+            widget: "object"
+            fields: *product_fields

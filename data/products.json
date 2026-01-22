@@ -1,0 +1,233 @@
+{
+  "gmail": {
+    "cardTitleLines": ["Bộ Nâng Cấp", "Gemini Pro", "NotebookLLM Pro", "2TB Driver", "Chính Chủ"],
+    "pageTitle": "Nâng cấp Gmail chính chủ",
+    "subtitle": "Gemini Pro + NotebookLM Pro + 2 TB bộ nhớ và nhiều tính năng cao cấp khác.",
+    "plans": [
+      {
+        "id": "gmail_month",
+        "label": "Gói Tháng",
+        "price": "19K",
+        "unit": "/tháng",
+        "best": true,
+        "bullets": [],
+        "ctaMsg": "Mình muốn đăng ký nâng cấp Gmail gói THÁNG. Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "gmail_year",
+        "label": "Gói Năm",
+        "price": "159K",
+        "unit": "/năm",
+        "best": false,
+        "bullets": [],
+        "ctaMsg": "Mình muốn đăng ký nâng cấp Gmail gói NĂM. Nhờ tư vấn giúp mình nhé!"
+      }
+    ],
+    "highlights": []
+  },
+  "canva": {
+    "cardTitleLines": ["Nâng Cấp", "Canva Pro", "Canva Edu"],
+    "pageTitle": "Nâng cấp Canva Pro / Edu",
+    "subtitle": "Thiết kế không giới hạn, kho template/asset premium, xuất file chất lượng cao.",
+    "plans": [
+      {
+        "id": "canva_1m",
+        "label": "Pro 1 Tháng",
+        "price": "19.000",
+        "unit": "VND",
+        "best": false,
+        "bullets": [],
+        "ctaMsg": "Mình muốn đăng ký Canva Pro gói 1 THÁNG (19.000đ). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "canva_3m",
+        "label": "Pro 3 Tháng",
+        "price": "29.000",
+        "unit": "VND",
+        "best": true,
+        "bullets": [],
+        "ctaMsg": "Mình muốn đăng ký Canva Pro gói 3 THÁNG (29.000đ). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "canva_6m",
+        "label": "Pro 6 Tháng",
+        "price": "49.000",
+        "unit": "VND",
+        "best": false,
+        "bullets": [],
+        "ctaMsg": "Mình muốn đăng ký Canva Pro gói 6 THÁNG (49.000đ). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "canva_12m",
+        "label": "Pro 12 Tháng",
+        "price": "89.000",
+        "unit": "VND",
+        "best": false,
+        "bullets": [],
+        "ctaMsg": "Mình muốn đăng ký Canva Pro gói 12 THÁNG (89.000đ). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "canva_edu3y",
+        "label": "Edu 3 Năm",
+        "price": "39.000",
+        "unit": "VND",
+        "best": false,
+        "bullets": [],
+        "ctaMsg": "Mình muốn đăng ký Canva EDU 3 NĂM (39.000đ). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "canva_admin",
+        "label": "Edu admin 500 slot (3 năm)",
+        "price": "Liên hệ",
+        "unit": "",
+        "best": false,
+        "bullets": [],
+        "ctaMsg": "Mình muốn nâng Canva admin Edu 3 NĂM. Nhờ tư vấn giúp mình nhé!"
+      }
+    ],
+    "highlights": [
+      "Canva Pro / Edu đầy đủ tính năng thiết kế",
+      "Kho template, ảnh, video, element premium",
+      "Xuất file chất lượng cao, không watermark",
+      "Hỗ trợ kích hoạt nhanh, dùng trên mọi thiết bị"
+    ]
+  },
+  "chatgpt": {
+    "cardTitleLines": ["Nâng Cấp", "ChatGPT"],
+    "pageTitle": "Nâng cấp ChatGPT",
+    "subtitle": "Plus • Go • Teacher • Business (Slot/Admin) • Kích hoạt nhanh",
+    "plans": [
+      {
+        "id": "gpt_plus_1m",
+        "label": "Gói Plus 1 Tháng",
+        "price": "50.000",
+        "unit": "VND",
+        "best": true,
+        "bullets": ["Tài khoản Shop cấp", "Bảo hành đầy đủ, hỗ trợ liên tục", "Cam kết bán 1 tài khoản cho 1 người"],
+        "ctaMsg": "Mình muốn đăng ký ChatGPT PLUS 1 THÁNG (50k). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "gpt_plus_1y",
+        "label": "Gói Plus 1 Năm",
+        "price": "300.000",
+        "unit": "VND",
+        "best": false,
+        "bullets": ["Tài khoản Shop cấp", "KHÔNG BẢO HÀNH", "Cam kết bán 1 tài khoản cho 1 người"],
+        "ctaMsg": "Mình muốn đăng ký ChatGPT PLUS 1 NĂM (500k). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "gpt_teacher_20m",
+        "label": "Gói Teacher 20 Tháng",
+        "price": "200.000",
+        "unit": "VND",
+        "best": false,
+        "bullets": ["Tài khoản Shop cấp", "Bảo hành 1 Tháng", "Tính năng ngang bằng gói Plus"],
+        "ctaMsg": "Mình muốn đăng ký ChatGPT TEACHER 20 THÁNG (200k). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "gpt_go_12m",
+        "label": "Gói Go 12 Tháng",
+        "price": "189.000",
+        "unit": "VND",
+        "best": false,
+        "bullets": ["Tài khoản Shop cấp", "Bảo hành 2 tháng", "Phù hợp nhu cầu cơ bản/nâng cao"],
+        "ctaMsg": "Mình muốn đăng ký ChatGPT GO 12 THÁNG (189k). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "gpt_slot_business_1m",
+        "label": "Slot Business 1 Tháng",
+        "price": "89.000",
+        "unit": "VND",
+        "best": false,
+        "bullets": ["Dạng Slot, đảm bảo riêng tư", "Bảo hành đầy đủ", "Tính năng cao cấp hơn gói Plus"],
+        "ctaMsg": "Mình muốn đăng ký ChatGPT BUSINESS - SLOT 1 THÁNG (89k). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "gpt_admin_business_1m",
+        "label": "Admin Business 1 Tháng",
+        "price": "123.000",
+        "unit": "VND",
+        "best": false,
+        "bullets": ["Dạng Admin (quản trị workspace)", "Bảo hành đầy đủ", "Thêm tối đa 5 slot cùng sử dụng"],
+        "ctaMsg": "Mình muốn đăng ký ChatGPT BUSINESS - ADMIN 1 THÁNG (123k). Nhờ tư vấn giúp mình nhé!"
+      }
+    ],
+    "highlights": [
+      "Kích hoạt nhanh, hỗ trợ tận tình",
+      "Tư vấn chọn gói phù hợp nhu cầu",
+      "Bảo hành theo cam kết của shop"
+    ]
+  },
+  "veo3": {
+    "cardTitleLines": ["Veo3 Ultra", "Google ultra"],
+    "pageTitle": "Tài khoản Veo3 Ultra",
+    "subtitle": "Flow • Veo • Whisk • Gemini • NotebookLM (Hạn mức cao)",
+    "plans": [
+      {
+        "id": "veo3_1m",
+        "label": "Veo3 Ultra 1 Tháng",
+        "price": "59.000",
+        "unit": "VND",
+        "best": true,
+        "bullets": [
+          "45.000 Credit (Tín dụng)",
+          "Tài khoản Shop cấp",
+          "Bảo hành đầy đủ, hỗ trợ liên tục",
+          "Cam kết bán 1 tài khoản cho 1 người",
+          "Có các tài khoản ngắn hạn xả siêu rẻ"
+        ],
+        "ctaMsg": "Mình muốn đăng ký Veo3 Ultra 1 THÁNG (59k). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "veo3_1m_12_5",
+        "label": "Google Ultra 1 Tháng 12.500 Credit (có gia hạn)",
+        "price": "350.000",
+        "unit": "VND",
+        "best": true,
+        "bullets": [
+          "12.500 Credit (Tín dụng)",
+          "Nâng chính chủ qua fam hoặc dùng Tài khoản Shop cấp",
+          "Bảo hành đầy đủ, hỗ trợ liên tục",
+          "Có 30 TB cho Photo / Drive (tuỳ gói)"
+        ],
+        "ctaMsg": "Mình muốn đăng ký Google Ultra 1 THÁNG (350k). Nhờ tư vấn giúp mình nhé!"
+      }
+    ],
+    "highlights": [
+      "Truy cập Flow với Hạn mức cao nhất cho công cụ làm phim AI, cùng quyền truy cập vào Veo 3.1",
+      "Truy cập Whisk với Hạn mức cao nhất để tạo video từ hình ảnh bằng Veo 3",
+      "Truy cập Ứng dụng Gemini với Hạn mức cao nhất cho các tính năng và mô hình, quyền sử dụng Deep Think",
+      "Quyền truy cập NotebookLM với cao nhất vào cộng sự nghiên cứu của Google"
+    ]
+  },
+  "capcut": {
+    "cardTitleLines": ["Capcut Pro"],
+    "pageTitle": "Capcut Pro",
+    "subtitle": "Tài khoản Pro, kích hoạt nhanh, dùng đa thiết bị.",
+    "plans": [
+      {
+        "id": "capcut_pro_1m",
+        "label": "Gói Pro 1 Tháng",
+        "price": "39.000",
+        "unit": "VND",
+        "best": true,
+        "bullets": ["Tài khoản Shop cấp", "Bảo hành đầy đủ, hỗ trợ liên tục", "Cam kết bán 1 tài khoản cho 1 người", "Đăng nhập 2 thiết bị"],
+        "ctaMsg": "Mình muốn đăng ký Capcut Pro 1 THÁNG (39k). Nhờ tư vấn giúp mình nhé!"
+      },
+      {
+        "id": "capcut_pro_6m",
+        "label": "Gói Pro 6 Tháng",
+        "price": "300.000",
+        "unit": "VND",
+        "best": false,
+        "bullets": ["Tài khoản Shop cấp", "Bảo hành đầy đủ, hỗ trợ liên tục", "Cam kết bán 1 tài khoản cho 1 người", "Đăng nhập 2-3 thiết bị"],
+        "ctaMsg": "Mình muốn đăng ký Capcut Pro 6 THÁNG (300k). Nhờ tư vấn giúp mình nhé!"
+      }
+    ],
+    "highlights": [
+      "Kích hoạt nhanh, hỗ trợ tận tình",
+      "Tư vấn chọn gói phù hợp nhu cầu",
+      "Bảo hành theo cam kết của shop"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thống kê click</title>
+  <style>
+    body{font-family:system-ui; padding:20px; color:#111827}
+    table{border-collapse:collapse; width:100%}
+    th,td{border:1px solid #e5e7eb; padding:10px; vertical-align:top}
+    th{background:#f9fafb; text-align:left}
+    .count{text-align:center; font-weight:800; width:120px}
+    .muted{color:#6b7280}
+  </style>
+</head>
+<body>
+  <h2>Thống kê lượt click (tổng tất cả người truy cập)</h2>
+  <p class="muted">Nguồn: Netlify Functions + Netlify Blobs.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Dịch vụ</th>
+        <th>Link</th>
+        <th class="count">Lượt click</th>
+      </tr>
+    </thead>
+    <tbody id="body"></tbody>
+  </table>
+
+  <script>
+    fetch("/.netlify/functions/stats")
+      .then(r => r.json())
+      .then(rows => {
+        const tbody = document.getElementById("body");
+        if (!rows || !rows.length) {
+          tbody.innerHTML = `<tr><td colspan="3" class="muted">Chưa có dữ liệu</td></tr>`;
+          return;
+        }
+        tbody.innerHTML = rows.map(x => `
+          <tr>
+            <td><strong>${x.label || ""}</strong></td>
+            <td style="word-break:break-all">
+              <a href="${x.href || "#"}" target="_blank" rel="noopener">${x.href || ""}</a>
+            </td>
+            <td class="count">${x.count || 0}</td>
+          </tr>
+        `).join("");
+      })
+      .catch(() => {
+        document.getElementById("body").innerHTML =
+          `<tr><td colspan="3" class="muted">Lỗi tải thống kê</td></tr>`;
+      });
+  </script>
+</body>
+</html>

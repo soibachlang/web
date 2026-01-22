@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "markText": "VH",
+    "name": "Văn Hào Luxury",
+    "subtitle": "Dịch vụ nâng cấp • cập nhật thường xuyên"
+  },
+  "contact": {
+    "zalo": "https://zalo.me/84394717345",
+    "telegram": "https://t.me/hao_pro"
+  },
+  "home": {
+    "layout": {
+      "leftTallSlug": "gmail",
+      "rightSlugs": ["canva", "chatgpt", "veo3", "capcut"]
+    },
+    "cards": [
+      {"slug": "gmail", "style": "light"},
+      {"slug": "canva", "style": "light"},
+      {"slug": "chatgpt", "style": "light"},
+      {"slug": "veo3", "style": "light"},
+      {"slug": "capcut", "style": "light"}
+    ]
+  }
+}
